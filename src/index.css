@@ -1,0 +1,147 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #ffffff;
+  color: #111111;
+}
+
+.app {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 24px 16px 48px;
+}
+
+.app__header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.app__title {
+  margin: 0;
+  font-size: 40px;
+  font-weight: 600;
+}
+
+.app__refresh {
+  width: 40px;
+  height: 40px;
+  border: 1px solid #cccccc;
+  border-radius: 50%;
+  background: #ffffff;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.app__refresh:hover {
+  background: #f5f5f5;
+}
+
+.app__status {
+  margin: 0 0 16px;
+  color: #777777;
+}
+
+.app__status_error {
+  color: #d32f2f;
+}
+
+.notes-list {
+  list-style: none;
+  margin: 0 0 40px;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 48px;
+}
+
+.notes-list__item {
+  flex: 0 0 auto;
+}
+
+.note-card {
+  position: relative;
+  width: 240px;
+  min-height: 170px;
+  border: 1px solid #111111;
+  padding: 32px 20px 20px;
+}
+
+.note-card__content {
+  margin: 0;
+  text-align: center;
+  line-height: 1.9;
+}
+
+.note-card__delete {
+  position: absolute;
+  top: -14px;
+  right: -14px;
+  width: 28px;
+  height: 28px;
+  border: 1px solid #cccccc;
+  border-radius: 50%;
+  background: #ffffff;
+  color: #e53935;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.note-card__delete:hover {
+  background: #ffebee;
+}
+
+.notes-form {
+  display: flex;
+  flex-direction: column;
+  max-width: 360px;
+}
+
+.notes-form__label {
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+.notes-form__textarea {
+  width: 100%;
+  height: 110px;
+  border: 1px solid #111111;
+  padding: 12px;
+  font: inherit;
+  resize: vertical;
+}
+
+.notes-form__error {
+  margin-top: 6px;
+  color: #d32f2f;
+  font-size: 13px;
+}
+
+.notes-form__submit {
+  align-self: flex-end;
+  margin-top: -22px;
+  margin-right: 12px;
+  width: 44px;
+  height: 44px;
+  border: 1px solid #cccccc;
+  border-radius: 50%;
+  background: #ffffff;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.notes-form__submit:hover {
+  background: #f5f5f5;
+}
